@@ -9,7 +9,6 @@ This is a temporary script file.
 import re
 import sys
 
-#debug = 100
 debug = 0
 
 if debug:
